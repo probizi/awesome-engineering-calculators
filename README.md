@@ -11,6 +11,7 @@
 
 - [HVAC & Mechanical](#hvac--mechanical)
 - [Electrical & Power](#electrical--power)
+- [Structural](#structural)
 
 ---
 
@@ -101,6 +102,14 @@
 | [Voltage Drop Calculator](https://calcengineer.com/electrical/voltage-drop-calculator/) | General voltage drop for any conductor |
 | [Voltage Drop Calculator (NEC Aluminum)](https://calcengineer.com/electrical/voltage-drop-calculator-nec-aluminum/) | NEC-compliant voltage drop for aluminum conductors |
 | [Voltage Drop Calculator (NEC Copper)](https://calcengineer.com/electrical/voltage-drop-calculator-nec-copper/) | NEC-compliant voltage drop for copper conductors |
+
+---
+
+## Structural
+
+| Calculator | Description |
+|---|---|
+| [Cvil Eurocode calculators](https://cvil.nl/calculators/) | Wind, load combinations, beams and concrete sections to the Eurocodes with the Dutch National Annexes |
 
 ---
 
