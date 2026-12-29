@@ -101,6 +101,7 @@
 | [Voltage Drop Calculator](https://calcengineer.com/electrical/voltage-drop-calculator/) | General voltage drop for any conductor |
 | [Voltage Drop Calculator (NEC Aluminum)](https://calcengineer.com/electrical/voltage-drop-calculator-nec-aluminum/) | NEC-compliant voltage drop for aluminum conductors |
 | [Voltage Drop Calculator (NEC Copper)](https://calcengineer.com/electrical/voltage-drop-calculator-nec-copper/) | NEC-compliant voltage drop for copper conductors |
+| [OhmZone](https://www.ohmzone.space) | 80 free engineering calculators in 9 disciplines and 4 languages; Canadian industrial electrical per CEC/CSA C22.1 |
 
 ---
 
